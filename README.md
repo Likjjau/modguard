@@ -15,7 +15,8 @@ Magisk / KernelSU / APatch 模块开机早期就以 root 运行。常见的防�
 ## Install / 安装
 
 ```bash
-pip install modguard        # or: pipx install modguard
+pip install git+https://github.com/Likjjau/modguard.git
+# or: pipx install git+https://github.com/Likjjau/modguard.git
 # from source / 源码:
 git clone https://github.com/Likjjau/modguard && cd modguard
 pip install .
